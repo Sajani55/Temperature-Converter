@@ -9,26 +9,38 @@
 <body>
   <main>
     <h1>Temperature Converter</h1>
+    <p class="intro">Celsius, Fahrenheit and Kelvin, converted as you type.</p>
 
     <label for="value">Value</label>
     <input id="value" type="number" step="any" value="100">
 
-    <label for="from">From</label>
-    <select id="from">
-      <option value="C">Celsius</option>
-      <option value="F">Fahrenheit</option>
-      <option value="K">Kelvin</option>
-    </select>
+    <div class="units">
+      <div>
+        <label for="from">From</label>
+        <select id="from">
+          <option value="C">Celsius (°C)</option>
+          <option value="F">Fahrenheit (°F)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+      </div>
+      <div>
+        <label for="to">To</label>
+        <select id="to">
+          <option value="C">Celsius (°C)</option>
+          <option value="F" selected>Fahrenheit (°F)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+      </div>
+    </div>
 
-    <label for="to">To</label>
-    <select id="to">
-      <option value="C">Celsius</option>
-      <option value="F" selected>Fahrenheit</option>
-      <option value="K">Kelvin</option>
-    </select>
+    <section class="readout" aria-live="polite">
+      <div id="result-small"></div>
+      <div id="result"></div>
+    </section>
 
-    <div id="result"></div>
+    <p class="footer"><a href="tests.html">Run the tests</a></p>
   </main>
+
   <script src="converter.js"></script>
   <script src="app.js"></script>
 </body>
