@@ -41,13 +41,21 @@ Open `tests.html` in a browser or click **Run the tests** on the main page. Each
 
 ## Files
 
+
+## Files
+
 | File | Purpose |
 |---|---|
 | `index.html` | Main application interface |
 | `style.css` | Application design and layout |
 | `app.js` | Reads user input and displays the result |
 | `converter.js` | Temperature conversion functions |
-| `tests.html`, `tests.js` | Automated tests for the conversion functions |
+| `tests.html` | Automated test page |
+| `tests.js` | Automated test cases |
+| `ui.png` | Application screenshot |
+| `architecture.png` | Architecture diagram |
+| `README.md` | Project documentation |
+
 
 ## Architecture
 
