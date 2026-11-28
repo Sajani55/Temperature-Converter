@@ -1,23 +1,30 @@
-// app.js: connects the page to the conversion functions
 
 const valueInput = document.getElementById("value");
 const fromSelect = document.getElementById("from");
 const toSelect = document.getElementById("to");
+const resultSmall = document.getElementById("result-small");
 const result = document.getElementById("result");
+
+const symbols = { C: "°C", F: "°F", K: "K" };
 
 function update() {
   const value = parseFloat(valueInput.value);
+  result.classList.remove("error");
 
   if (isNaN(value)) {
-    result.textContent = "Please enter a number";
+    resultSmall.textContent = "";
+    result.textContent = "Enter a number";
+    result.classList.add("error");
     return;
   }
 
   const answer = convertTemperature(value, fromSelect.value, toSelect.value);
-  result.textContent = value + " " + fromSelect.value + " = " + answer.toFixed(2) + " " + toSelect.value;
+  const rounded = Math.round(answer * 100) / 100;
+
+  resultSmall.textContent = value + " " + symbols[fromSelect.value] + " equals";
+  result.textContent = rounded + " " + symbols[toSelect.value];
 }
 
-// run update whenever the user changes something
 valueInput.addEventListener("input", update);
 fromSelect.addEventListener("change", update);
 toSelect.addEventListener("change", update);
