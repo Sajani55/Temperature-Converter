@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Converter tests</title>
+  <style>
+    body { font: 16px sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    li { list-style: none; font-family: monospace; padding: 3px 0; }
+    .pass { color: green; }
+    .fail { color: red; }
+  </style>
+</head>
+<body>
+  <h1>Converter tests</h1>
+  <p id="summary"></p>
+  <ul id="results"></ul>
+  <p><a href="index.html">Back to the converter</a></p>
+
+  <!-- converter.js must load first, because the tests use its functions -->
+  <script src="converter.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>
