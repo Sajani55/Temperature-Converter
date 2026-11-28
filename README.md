@@ -48,7 +48,6 @@ Open `tests.html` in a browser or click **Run the tests** on the main page. Each
 | `app.js` | Reads user input and displays the result |
 | `converter.js` | Temperature conversion functions |
 | `tests.html`, `tests.js` | Automated tests for the conversion functions |
-| `images/` | Application screenshot and architecture diagram |
 
 ## Architecture
 
