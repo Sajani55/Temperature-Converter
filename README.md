@@ -10,7 +10,7 @@ A small web page that converts temperatures between Celsius, Fahrenheit and Kelv
 - Report: 
 ## Screenshot
 
-![Screenshot of the Temperature Converter](images/ui.png)
+![Screenshot of the Temperature Converter](ui.png)
 
 ## Project Requirements
 
@@ -52,10 +52,10 @@ Open `tests.html` in a browser or click **Run the tests** on the main page. Each
 
 ## Architecture
 
-![Architecture diagram](images/architecture.png)
+![Architecture diagram](architecture.png)
 
 - **Page (`index.html`, `style.css`):** Displays the input form and result.
-- **UI logic (`app.js`):** Reads input, calls the converter and displays the answer.
+- **UI logic (`app.js`):** Reads input, calls the converter, and displays the answer.
 - **Conversion logic (`converter.js`):** Contains the mathematical conversion functions.
 - **Tests (`tests.html`, `tests.js`):** Call the conversion functions directly.
 
