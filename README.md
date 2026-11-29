@@ -7,7 +7,7 @@ A small web page that converts temperatures between Celsius, Fahrenheit and Kelv
 
 - Live app: https://sajani55.github.io/Temperature-Converter/
 - Test page: https://sajani55.github.io/Temperature-Converter/tests.html
-- Report: 
+- Report: https://docs.google.com/document/d/1CrxG55KCnq3SXhhZSNqH-Gx5Mno2f762ln-4ah9sJ4Q/edit?tab=t.0 
 ## Screenshot
 
 ![Screenshot of the Temperature Converter](ui.png)
