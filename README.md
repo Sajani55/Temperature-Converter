@@ -38,9 +38,21 @@ Open `tests.html` in a browser or click **Run the tests** on the main page. Each
 | 100°C to Fahrenheit | 212°F |
 | 0°C to Kelvin | 273.15 K |
 | 32°F to Celsius | 0°C |
+## Testing Evidence
 
-## Files
+### Successful Automated Tests
 
+All three automated tests passed.
+
+![Successful test results](test-results.png)
+
+### Failed Test Demonstration
+
+The Celsius-to-Fahrenheit formula was temporarily changed from +32 to +30 to verify that the automated test could detect an incorrect calculation.
+
+![Failed test results](failed-test.png)
+
+The correct formula was restored after testing.
 
 ## Files
 
@@ -86,4 +98,4 @@ The conversion functions are stored separately in `converter.js` and do not inte
 - GitHub and GitHub Pages for source code management and hosting.
 - Draw.io for creating the architecture diagram.
 - Grammarly and QuillBot for grammar checking and improving report writing.
-- ChatGPT for understanding the course assignment, code guidance, testing and project documentation.
+- ChatGPT for understanding project requirements, code guidance, testing, architecture diagram generation, and documentation.
