@@ -1,6 +1,6 @@
 
 function celsiusToFahrenheit(c) {
-  return c * 9 / 5 + 30;
+  return c * 9 / 5 + 32;
 }
 
 function fahrenheitToCelsius(f) {
