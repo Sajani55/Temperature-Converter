@@ -46,13 +46,7 @@ All three automated tests passed.
 
 ![Successful test results](test-results.png)
 
-### Failed Test Demonstration
 
-The Celsius-to-Fahrenheit formula was temporarily changed from +32 to +30 to verify that the automated test could detect an incorrect calculation.
-
-![Failed test results](failed-test.png)
-
-The correct formula was restored after testing.
 
 ## Files
 
